@@ -1,0 +1,13 @@
+numbers = [10, 50, 25,12,32]
+numbers.append(40)
+print(numbers)
+numbers.remove(25)
+print(numbers)
+numbers.insert(1, 15)
+print(numbers)
+numbers.sort()
+print(numbers)
+numbers.pop()
+print(numbers)
+numbers.reverse()
+print(numbers)
