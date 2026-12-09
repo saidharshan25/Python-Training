@@ -1,0 +1,7 @@
+numbers = [10, 50, 30, 80, 40, 80]
+unique_numbers = list(set(numbers))
+unique_numbers.sort()
+if len(unique_numbers) >= 2:
+    print("Second Largest:", unique_numbers[-2])
+else:
+    print("Second largest number does not exist")
